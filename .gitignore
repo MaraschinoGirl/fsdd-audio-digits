@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env / IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Outputs / data / models
+results*/
+results/
+*.joblib
+data_fsdd/
+
+# OS
+.DS_Store
